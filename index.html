@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Umbral, un cuaderno visual de arquitectura. Tres lecturas para descubrir el ritmo, la luz y los umbrales de la ciudad.">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>Umbral — Cuaderno de arquitectura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="inicio">
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="frame bar">
+    <a class="brand" href="#inicio"><span class="mark" aria-hidden="true"></span>Umbral</a>
+    <nav aria-label="Principal">
+      <details class="menu"><summary>Lecturas</summary><ul>
+        <li><a href="#ritmo">El ritmo</a></li><li><a href="#luz">La luz</a></li><li><a href="#paso">El umbral</a></li>
+      </ul></details>
+      <a href="#cuaderno">El cuaderno</a>
+    </nav>
+  </header>
+  <main class="frame" id="contenido">
+    <section class="hero" aria-labelledby="portada">
+      <div class="intro">
+        <p class="label"><span class="rule"></span>Cuaderno de arquitectura</p>
+        <h1 id="portada">Leer la<br><em>ciudad.</em></h1>
+        <p class="lead">Un paseo a pie de calle para descubrir cómo la repetición, la luz y los espacios de paso dan forma a lo que habitamos.</p>
+        <a class="button" href="#lecturas">Explorar las lecturas</a>
+      </div>
+      <figure><img src="ritmo.jpg" alt="Hileras de arcos en la fachada del Palazzo della Civiltà Italiana de Roma" fetchpriority="high"><figcaption>Lámina de apertura <span>/</span> Ritmo</figcaption></figure>
+    </section>
+    <section id="lecturas" aria-labelledby="lecturas-titulo">
+      <div class="section-head"><h2 id="lecturas-titulo">Lecturas de campo</h2><span class="label">Arquitectura cotidiana</span></div>
+      <div class="articles">
+        <article id="ritmo"><img loading="lazy" src="ritmo.jpg" alt="Hileras de arcos en la fachada del Palazzo della Civiltà Italiana de Roma"><p class="label">Forma</p><h3>El pulso de la fachada</h3><p>Sigue una fila de ventanas con la mirada. La distancia entre huecos marca un compás que acompaña el paso del peatón.</p><details><summary>Nota de campo</summary><p>Busca el punto donde se rompe la serie. Un balcón más profundo o una ventana cegada pueden revelar una reforma que pasa inadvertida desde lejos.</p></details></article>
+        <article id="luz"><img loading="lazy" src="luz.jpg" alt="Un haz de sol entra por el óculo del Panteón de Roma"><p class="label">Luz</p><h3>Dibujar con sombra</h3><p>La luz rasante hace visible el espesor de un muro. Allí donde el sol se interrumpe, la sombra dibuja su sección.</p><details><summary>Nota de campo</summary><p>Vuelve al mismo punto por la tarde. Compara el borde de una sombra con el de la mañana y observa qué relieves aparecen al cambiar el ángulo del sol.</p></details></article>
+        <article id="paso"><img loading="lazy" src="umbral.jpg" alt="Galería porticada del santuario de San Luca en Bolonia"><p class="label">Espacio</p><h3>Antes de entrar</h3><p>Un porche prolonga la calle bajo cubierta. Durante unos pasos cambian la temperatura, el sonido y la distancia entre las personas.</p><details><summary>Nota de campo</summary><p>Cruza despacio una entrada. Localiza el instante en que te sientes dentro y comprueba si coincide con la puerta, el primer escalón o el cambio de pavimento.</p></details></article>
+      </div>
+    </section>
+    <aside id="cuaderno"><h2>El cuaderno</h2><p>Umbral es una práctica de observación arquitectónica. Cada lectura propone un detalle que puedes reconocer en tu próximo paseo y una pregunta para mirar de nuevo.</p></aside>
+  </main>
+  <footer class="frame"><a class="brand" href="#inicio">Umbral</a><div class="social"><a class="credits" href="https://github.com/alvarofierrof1/umbral-arquitectura/blob/main/design.md#fotograf%C3%ADas">Créditos</a> Compartir <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Falvarofierrof1.github.io%2Fumbral-arquitectura%2F" aria-label="Compartir en LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a><a href="https://twitter.com/intent/tweet?text=Umbral&amp;url=https%3A%2F%2Falvarofierrof1.github.io%2Fumbral-arquitectura%2F" aria-label="Compartir en X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></div></footer>
+  <a class="top" href="#inicio" aria-label="Volver al inicio">↑</a>
+  <script>
+    const menu = document.querySelector('.menu');
+    document.addEventListener('click', event => {
+      if (!menu.contains(event.target) || event.target.closest('.menu a')) menu.open = false;
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.open) {
+        menu.open = false;
+        menu.querySelector('summary').focus();
+      }
+    });
+
+  </script>
+</body>
+</html>
+
+
